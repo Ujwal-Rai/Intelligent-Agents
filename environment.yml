@@ -1,0 +1,12 @@
+name: myproject
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - notebook
+  - ipykernel
+  - numpy
+  - pandas
+  - matplotlib
+  - ipympl
+  - pip
